@@ -1,0 +1,7 @@
+.main-content {
+  padding: 2rem 1rem;
+  min-height: calc(
+    100vh - 120px
+  ); // Ajusta altura para ocupar a tela inteira menos header/footer
+  background-color: #f9f9f9;
+}

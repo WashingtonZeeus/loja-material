@@ -1,0 +1,102 @@
+<!-- Menu central -->
+<nav class="home-menu">
+  <button mat-icon-button class="menu-icon">
+    <mat-icon>menu</mat-icon>
+  </button>
+
+  <a routerLink="/" class="menu-link">| Home</a>
+  <a routerLink="/produtos" class="menu-link">| Produtos</a>
+  <a routerLink="/contato" class="menu-link">| Contato</a>
+</nav>
+
+<div class="banner-container">
+  <button mat-icon-button class="prev" (click)="prevSlide()">
+    <mat-icon>chevron_left</mat-icon>
+  </button>
+
+  <div class="banner-slide">
+    <img [src]="banners[currentIndex]" alt="Banner" />
+  </div>
+
+  <button mat-icon-button class="next" (click)="nextSlide()">
+    <mat-icon>chevron_right</mat-icon>
+  </button>
+</div>
+<!-- Conteúdo da Home -->
+<section class="construction-content">
+  <div class="services">
+    <h2>Nossos Serviços</h2>
+    <ul>
+      <li>
+        <img src="assets/images/homepage/inst1.png" alt="Reformas" />
+        <span>Reformas Residenciais e Comerciais</span>
+      </li>
+      <li>
+        <img src="assets/images/homepage/inst2.png" alt="Obras" />
+        <span>Construção de Obras Novas</span>
+      </li>
+      <li>
+        <img src="assets/images/homepage/inst3.png" alt="Projetos" />
+        <span>Projetos Arquitetônicos</span>
+      </li>
+      <li>
+        <img src="assets/images/homepage/inst4.png" alt="Materiais" />
+        <span>Venda de Materiais de Construção</span>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="construction-content">
+  <div class="services">
+    <h2>Nossos Serviços</h2>
+    <ul>
+      <li>
+        <img src="assets/images/homepage/inst1.png" alt="Reformas" />
+        <span>Reformas Residenciais e Comerciais</span>
+      </li>
+      <li>
+        <img src="assets/images/homepage/inst2.png" alt="Obras" />
+        <span>Construção de Obras Novas</span>
+      </li>
+      <li>
+        <img src="assets/images/homepage/inst3.png" alt="Projetos" />
+        <span>Projetos Arquitetônicos</span>
+      </li>
+      <li>
+        <img src="assets/images/homepage/inst4.png" alt="Materiais" />
+        <span>Venda de Materiais de Construção</span>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="construction-content">
+  <div class="services">
+    <h2>Nossos Serviços</h2>
+    <ul>
+      <li>
+        <img src="assets/images/homepage/inst1.png" alt="Reformas" />
+        <span>Reformas Residenciais e Comerciais</span>
+      </li>
+      <li>
+        <img src="assets/images/homepage/inst2.png" alt="Obras" />
+        <span>Construção de Obras Novas</span>
+      </li>
+      <li>
+        <img src="assets/images/homepage/inst3.png" alt="Projetos" />
+        <span>Projetos Arquitetônicos</span>
+      </li>
+      <li>
+        <img src="assets/images/homepage/inst4.png" alt="Materiais" />
+        <span>Venda de Materiais de Construção</span>
+      </li>
+    </ul>
+  </div>
+  <div class="about">
+    <h2>Sobre Nós</h2>
+    <p>
+      Somos especialistas em construção civil, oferecendo soluções completas
+      para sua obra. Trabalhamos com profissionais qualificados, materiais de
+      alta qualidade e atendimento personalizado.
+    </p>
+  </div>
+</section>

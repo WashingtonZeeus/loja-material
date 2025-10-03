@@ -1,0 +1,36 @@
+<!-- Linha fina laranja fixa no topo -->
+<div class="top-line"></div>
+
+<!-- Conteúdo do Header -->
+<mat-toolbar class="main-header">
+  <!-- Barra de pesquisa -->
+  <div class="search-container">
+    <mat-form-field appearance="outline" class="search-field">
+      <mat-label>Pesquisar</mat-label>
+      <input matInput />
+      <button mat-icon-button matSuffix>
+        <mat-icon>search</mat-icon>
+      </button>
+    </mat-form-field>
+  </div>
+
+  <!-- Logo central -->
+  <div class="logo-container">
+    <img src="../../../assets/images/homepage/icon/icon2.png" alt="Logo" />
+  </div>
+
+  <!-- User e carrinho -->
+  <div class="user-cart-container">
+    <div class="user-info">
+      <mat-icon style="width: auto">person</mat-icon>
+      <div class="user-text">
+        <span>Bem-vindo!</span>
+        <a href="#">Logar ou cadastre-se</a>
+      </div>
+    </div>
+
+    <button mat-icon-button class="cart-button">
+      <mat-icon>shopping_cart</mat-icon>
+    </button>
+  </div>
+</mat-toolbar>

@@ -1,0 +1,98 @@
+/* Linha laranja fixa no topo */
+.top-line {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 4px; // ajuste conforme desejar
+  background-color: orange;
+  z-index: 1100; // maior que o header
+}
+
+/* Header abaixo da linha laranja */
+.main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000; // garante que fique acima dos outros elementos
+
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 1rem;
+  color: black;
+
+  /* Para garantir que nada fique em cima da linha laranja */
+  margin-top: 0;
+
+  .search-container {
+    flex: 0 0 400px;
+    max-width: none;
+    margin-top: 25px;
+    margin-left: 32px;
+
+    .search-field {
+      width: 100%;
+    }
+
+    ::ng-deep
+      .mat-form-field-appearance-outline.mat-focused
+      .mat-form-field-outline-thick {
+      stroke: orange !important;
+    }
+  }
+
+  .logo-container {
+    flex: 1 1 auto;
+    display: flex;
+    justify-content: center;
+
+    img {
+      width: 60px;
+      height: 60px;
+      object-fit: contain;
+    }
+  }
+
+  .user-cart-container {
+    flex: 0 0 auto;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 1rem;
+    margin-right: 150px;
+
+    .user-info {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+
+      mat-icon {
+        color: orange;
+        font-size: 30px;
+      }
+      .user-text {
+        display: flex;
+        flex-direction: column;
+        font-size: 0.8rem;
+        line-height: 1.2rem;
+        span {
+          font-weight: bold;
+        }
+
+        a {
+          text-decoration: none;
+          color: black;
+        }
+      }
+    }
+
+    .cart-button {
+      font-size: 30px;
+      color: orange;
+      margin-left: 70px;
+    }
+  }
+}
